@@ -1,0 +1,11 @@
+gallery-project/
+├── index.html
+├── _20230414_191408-01.jpeg
+├── banner.jpg
+├── pic with bike.jpg
+├── Screenshot 2025-05-07 201326.jpg
+├── Screenshot 2025-05-07 202330.jpg
+├── Screenshot 2025-05-07 202515.jpg
+├── Screenshot 2025-05-07 202619.jpg
+├── Screenshot 2025-05-07 202636.jpg
+└── Screenshot 2025-05-07 202654.jpg
